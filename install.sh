@@ -2,6 +2,8 @@
 
 source ./shell/colors.sh
 
+BINFILE="/usr/bin/knight"
+
 cat <<EOF
 
 A little advice before the instalation:
@@ -18,7 +20,15 @@ read -p "$confirmation_msg" res
 
 easy_in() {
   printf "=> Cleaning the File DIR...\n"
-  make production
+
+  if [[ -f "$BINFILE" ]]; then
+  {
+    make production_delete
+  }
+  else
+    make production
+  fi
+
   printf "=> All do perfect, only use 'knight' to call the program!\n\n"
 }
 

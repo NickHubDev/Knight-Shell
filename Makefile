@@ -9,9 +9,13 @@ build:
 	clear
 	./$(OUTPUT)
 
-production:
+production_delete:
 	$(CC) $(SRCS) -o $(NAME)
 	sudo rm -rf /usr/bin/knight 
+	sudo mv $(NAME) /usr/bin/
+
+production:
+	$(CC) $(SRCS) -o $(NAME)
 	sudo mv $(NAME) /usr/bin/
 
 clear:

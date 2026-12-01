@@ -1,15 +1,28 @@
-<h1 align="center">Knight -- Shell</h1>
-<h4 align="center">The Official KnightOS Shell</h4>
 
-## Version (0.6.0)
+<h1 align="center">KNIGHT SHELL</h1>
+<img src="./assets/banner/Knight-Shell.png" alt="Banner Knight Shell" >
+<br>
+<h4 align="center"><strong>The Official KnightOS Shell<strong></h4>
 
-Version **0.6.0** introduces many new features and bug fixes. The most important milestone is that this is the first fully functional version ready for users.
+<br>
+
+## Version (0.9.0 - FIXED)
+
+We are releasing a version that fixes multiple bugs and clarifies points in the documentation. Some of these fixes include:
+
+- Issues with character persistence in memory when using the Backspace key.
+
+- Segmentation faults in various parts of the code caused by `char *X = NULL` declarations.
+
+- Routing issues when using environment variables that include paths (e.g., `$HOME/.config` resulting in an error).
+
+If you want to understand all the changes, the future vision, and comparisons with previous versions, we recommend reading [Release Tracking](./docs/releases/).
 
 ## Installation
 
 #### How To Install?
 
-To install **KnightSH**, first clone the repository:
+To install **ksh**, first clone the repository:
 
 ```bash
 git clone https://github.com/NickHubDev/Knight-Shell.git
@@ -33,18 +46,25 @@ Press **"y"** or **Enter** to proceed. Once finished, you can launch the shell b
 knight
 ```
 
+#### Aclaration
+
+There is no need to worry about whether or not you had a previous version. This installer checks whether the file already existed at that location and functions accordingly.
+
 ## Features
 
 #### Efficiency
 Built entirely in C, this shell is designed to be highly efficient, lightweight, and fast.
 
-#### Simplicity
-We are working to bring new customization features to the public, including the ability to configure the shell using `.kss` files. These files are designed to be simple, easy to understand, and straightforward to write.
+#### Personalitation
+
+Currently, **customization in ksh** has a dedicated page in both its **wiki** and its **[documentation](./docs/)**. 
+
+While there are plans to introduce configuration files that are far simpler and more user-friendly in the future, for now, customization is limited to the prompt and is defined in a `config.sh` file located at: `~/.config/ksh/config.sh`
 
 ## Contributing
 
-Contributions are welcome! If you want to help improve Knight-Shell, feel free to fork the repository, create a new branch, and submit a Pull Request. You can also open an Issue to report bugs or suggest new features.
+Contributions are more than welcome! Feel free to fork the repository, develop your changes, and submit a pull request. Before doing so, please be sure to review both the [CODE OF CONDUCT](./CODE-OF-CONDUCT) and the [CONTRIBUTING](./CONTRIBUTING) guidelines; following these standards helps us maintain a cleaner and more efficient contribution process.
 
 ## License
 
-This project is open-source and available under the terms of the **MIT License**.<>
+This project is open-source and available under the terms of the **MIT License**.
